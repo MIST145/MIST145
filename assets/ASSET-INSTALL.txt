@@ -1,0 +1,9 @@
+MIST GOAT GitHub profile assets
+
+Extract this archive in the root of the MIST145/MIST145 repository.
+The images will be placed in the existing assets/ directory.
+
+Files:
+- assets/mist-goat-workstation.jpg
+- assets/mist-fivem-studio.jpg
+- assets/mist-toolkit-showcase.jpg
